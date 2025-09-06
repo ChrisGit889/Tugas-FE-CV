@@ -1,0 +1,114 @@
+/* Nama : Christhio Hermawan */
+/* NIM  : 535240050 */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #212121;
+  }
+
+  .cv-title {
+    text-align: center;
+    color: white;
+    font-size: 36px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px rgba(255,255,255,0.8),
+                 0 0 20px rgba(255,255,255,0.6),
+                 0 0 30px rgba(255,255,255,0.4);
+  }
+
+  .container {
+    display: flex;
+    max-width: 1000px;
+    margin: 20px auto;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.9),
+              0 0 40px rgba(255, 255, 255, 0.7),
+              0 0 60px rgba(255, 255, 255, 0.5);
+  }
+
+  .sidebar {
+    background-color: #1c1c1c;
+    color: white;
+    width: 35%;
+    padding: 30px 20px;
+  }
+
+  .sidebar img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; 
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 20px;
+    border: 5px solid #fff;
+  }
+
+  .section-title {
+    background-color: #17daef;
+    color: white;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 4px;
+    display: inline-block;
+    margin: 20px 0 10px;
+  }
+
+  .sidebar p {
+    margin: 6px 0;
+    font-size: 14px;
+  }
+
+  .contact, .social {
+    margin-top: 20px;
+  }
+
+  .main {
+    background-color: white;
+    width: 65%;
+    padding: 30px 40px;
+  }
+
+  .main h1 {
+    margin: 0;
+    font-size: 28px;
+  }
+
+  .main h2 {
+    margin: 5px 0 20px;
+    font-weight: normal;
+    color: #555;
+    font-size: 18px;
+  }
+
+  .main section {
+    margin-bottom: 25px;
+  }
+
+  .main section h3 {
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+    font-size: 18px;
+  }
+
+  .main ul {
+    margin: 0;
+    padding-left: 20px;
+  }
+
+  .main ul li {
+    margin-bottom: 8px;
+    font-size: 14px;
+  }
+
+  .edu, .exp {
+    margin-bottom: 15px;
+  }
+
+  .edu span, .exp span {
+    float: right;
+    color: #666;
+    font-size: 13px;
+  }
